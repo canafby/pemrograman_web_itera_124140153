@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-*.sqlite
-*.db
-.coverage
-.pytest_cache/
-*.egg-info/
